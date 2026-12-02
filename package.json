@@ -1,0 +1,25 @@
+{
+  "name": "lab1-mocha-chai-mtrx",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №1: Тестування бібліотеки Mtrx за допомогою Mocha та Chai",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --reporter spec"
+  },
+  "keywords": [
+    "mocha",
+    "chai",
+    "testing",
+    "matrix",
+    "mtrx"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2"
+  },
+  "dependencies": {
+    "mtrx": "^0.1.6"
+  }
+}
